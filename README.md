@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# $\color{blue}{\textbf{\textsf{Maxime DES TOUCHES}}}$
+# $\color{blue}{\textsf{\textsf{Maxime DES TOUCHES}}}$
 
 </div>
 
@@ -13,7 +13,7 @@
 
 <br>
 
-**[ <img src="https://flagcdn.com/w20/fr.png" width="15" alt="FR"> À propos ](#-à-propos) · [<img src="https://flagcdn.com/w20/gb.png" width="15" alt="EN"> About ](#about) · [🖥️ Lab TSSR](#lab-tssr) · [🌐 Développement Web](#développement-web) · [🛠️ Compétences](#compétences)**
+**[ <img src="https://flagcdn.com/w20/fr.png" width="15" alt="FR"> À propos ](#-à-propos) · [<img src="https://flagcdn.com/w20/gb.png" width="15" alt="EN"> About ](#-about) · [🖥️ Lab TSSR](#lab-tssr) · [🌐 Développement Web](#développement-web) · [🛠️ Compétences](#compétences)**
 
 
 <div align="center">
@@ -69,7 +69,7 @@ With several years of experience, I combine a background in web development and 
 ---
 
 <a id="lab-tssr"></a>
-## 🖥️ $\color{#0969DA}{\textsf{Lab TSSR}}$
+## 🖥️ $\color{blue}{\textsf{Lab TSSR}}$
 
 Dépôts consacrés à l'administration systèmes, aux réseaux, à la virtualisation et à l'automatisation (Windows Server, Debian, Proxmox, pfSense, Docker, PowerShell).
 
@@ -82,7 +82,7 @@ Dépôts consacrés à l'administration systèmes, aux réseaux, à la virtualis
 ---
 
 <a id="développement-web"></a>
-## 🌐  $\color{#1A7F37}{\textsf{Développement Web}}$
+## 🌐  $\color{green}{\textsf{Développement Web}}$
 
 Projets web de formation, outils personnels, intégration, utilisation d'API.
 
@@ -97,7 +97,7 @@ Projets web de formation, outils personnels, intégration, utilisation d'API.
 ---
 
 <a id="compétences"></a>
-## 🛠️ $\color{#8250DF}{\textsf{Compétences}}$
+## 🛠️ $\color{orange}{\textsf{Compétences}}$
 
 | Domaine | Technologies & Outils |
 | :--- | :--- |
