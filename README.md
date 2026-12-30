@@ -69,7 +69,7 @@ With several years of experience, I combine a background in web development and 
 ---
 
 <a id="lab-tssr"></a>
-## 🖥️ $\color{blue}{\textsf{Lab TSSR}}$
+# 🖥️ $\color{blue}{\textsf{Lab TSSR}}$
 
 Dépôts consacrés à l'administration systèmes, aux réseaux, à la virtualisation et à l'automatisation (Windows Server, Debian, Proxmox, pfSense, Docker, PowerShell).
 
@@ -82,7 +82,7 @@ Dépôts consacrés à l'administration systèmes, aux réseaux, à la virtualis
 ---
 
 <a id="développement-web"></a>
-## 🌐  $\color{green}{\textsf{Développement Web}}$
+# 🌐  $\color{green}{\textsf{Développement Web}}$
 
 Projets web de formation, outils personnels, intégration, utilisation d'API.
 
@@ -97,7 +97,7 @@ Projets web de formation, outils personnels, intégration, utilisation d'API.
 ---
 
 <a id="compétences"></a>
-## 🛠️ $\color{orange}{\textsf{Compétences}}$
+# 🛠️ $\color{orange}{\textsf{Compétences}}$
 
 | Domaine | Technologies & Outils |
 | :--- | :--- |
