@@ -2,11 +2,11 @@
 
 <div align="center">
 
-# $\color{blue}{\textsf{\textsf{Maxime DES TOUCHES}}}$
+# $\color{#64B5F6}{\textsf{\textsf{Maxime DES TOUCHES}}}$
 
 </div>
 
-**Technicien Supérieur Systèmes & Réseaux (TSSR) · Administration & Support IT**
+### Technicien Supérieur Systèmes & Réseaux (TSSR) · Administration & Support IT
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maxime%20Des%20Touches-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/maxime-destouches-tssr/)
 [![GitHub](https://img.shields.io/badge/GitHub-elreviae-181717?style=flat-square&logo=github)](https://github.com/elreviae)
