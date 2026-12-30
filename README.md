@@ -99,7 +99,7 @@ Projets web de formation, outils personnels, intégration, utilisation d'API.
 <a id="compétences"></a>
 # 🛠️ $\color{orange}{\textsf{Compétences}}$
 
-| Domaine | Technologies & Outils |
+| DOMAINE | TECJNOLOGIES & OUTILS |
 | :--- | :--- |
 | **Systèmes & Virtualisation** | Windows Server 2019/2022/2025 (AD DS, DNS, DHCP, GPO), Windows 10/11, Debian, VMware Workstation, Proxmox VE |
 | **Réseau** | VLAN, 802.1Q, routage inter-VLAN, OSPF, NAT, ACL, VPN, Wi-Fi |
