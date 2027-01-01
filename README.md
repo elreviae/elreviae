@@ -76,7 +76,7 @@ With several years of experience, I combine a background in web development and 
 | :--- | :--- |
 | ⏳ **[`LAB TSSR`](https://github.com/elreviae/lab-tssr)** | (EN COURS) - Ensemble de projets et procédures réalisées en formation TSSR, en stage ou à titre personnel.|
 | ✅ **[`import-AD`](https://github.com/elreviae/import-AD-Utilisateurs)** | Script PowerShell d'import automatisé d'utilisateurs dans Active Directory depuis un fichier CSV.| 
-| ✅ **[`Robocopy-script`](https://github.com/elreviae/Robocopy-script-tools)** |  Scripts PowerShell de synchronisation et de sauvegarde basés sur Robocopy.| 
+| ✅ **[`Robocopy-Scripts`](https://github.com/elreviae/Robocopy-script-tools)** |  Scripts PowerShell de synchronisation et de sauvegarde basé sur `Robocopy`.| 
 | ✅ **[`tools-cli`](https://github.com/elreviae/tools-cli)** | Aide-mémoire et guides CLI (Linux, WSL2, Windows, Docker).| 
 
 ---
