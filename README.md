@@ -74,7 +74,7 @@ With several years of experience, I combine a background in web development and 
 
 *Dépôts consacrés à l'administration systèmes, aux réseaux, à la virtualisation et à l'automatisation (Windows Server, Debian, Proxmox, pfSense, Docker, PowerShell).*
 
-| PROJET <img width="360" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"> | DESCRIPTION |
+| PROJET <img width="250" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"> | DESCRIPTION |
 | :--- | :--- |
 | ⏳ **[`LAB TSSR`](https://github.com/elreviae/lab-tssr)** | (EN COURS) - Ensemble de projets et procédures réalisées en formation TSSR, en stage ou à titre personnel.|
 | ✅ **[`import-AD-Utilisateurs`](https://github.com/elreviae/import-AD-Utilisateurs)** | Script PowerShell d'import automatisé d'utilisateurs dans Active Directory depuis un fichier CSV.| 
@@ -89,7 +89,7 @@ With several years of experience, I combine a background in web development and 
 
 *Projets web de formation, outils personnels, intégration, utilisation d'API.*
 
-| PROJET <img width="360" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">| DESCRIPTION |
+| PROJET <img width="250" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">| DESCRIPTION |
 | :--- | :--- |
 | ✅ **[`Django MOVIETV`](https://github.com/elreviae/django-movietv-tmdb)**  | Application Django pour explorer la tendances des films et séries via l'API TMDB. Hebergée sur Vercel. |
 | ✅ **[`WHOIS Lookup`](https://github.com/elreviae/whois-app)**  | Une application simple PHP de recherche WHOIS utilisant ip-api.com et Leaflet JS. |
@@ -105,7 +105,7 @@ With several years of experience, I combine a background in web development and 
 
 # 🛠️ $\color{orange}{\textsf{Compétences}}$
 
-| DOMAINE <img width="360" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">| TECJNOLOGIES & OUTILS |
+| DOMAINE <img width="250" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">| TECJNOLOGIES & OUTILS |
 | :--- | :--- |
 | **Systèmes & Virtualisation** | Windows Server 2019/2022/2025 (AD DS, DNS, DHCP, GPO), Windows 10/11, Debian, VMware Workstation, Proxmox VE |
 | **Réseau** | VLAN, 802.1Q, routage inter-VLAN, OSPF, NAT, ACL, VPN, Wi-Fi |
