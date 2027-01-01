@@ -45,7 +45,7 @@
 
 Support N1/N2 · Windows Server · Linux · Réseaux · PowerShell · Python · Supervision · Virtualisation
 
-📍 Vienne (86) — Mobile sur les départements 86, 36, 37 et 79
+📍 Vienne (86) - Mobile sur les départements 86, 36, 37 et 79
 
 **Mon parcours**
 
@@ -69,34 +69,55 @@ With several years of experience, I combine a background in web development and 
 ---
 
 <a id="lab-tssr"></a>
+
 # 🖥️ $\color{blue}{\textsf{Lab TSSR}}$
 
-Dépôts consacrés à l'administration systèmes, aux réseaux, à la virtualisation et à l'automatisation (Windows Server, Debian, Proxmox, pfSense, Docker, PowerShell).
+*Dépôts consacrés à l'administration systèmes, aux réseaux, à la virtualisation et à l'automatisation (Windows Server, Debian, Proxmox, pfSense, Docker, PowerShell).*
 
+⏳ **[`LAB TSSR`](https://github.com/elreviae/lab-tssr)** - (EN COURS) - Ensemble de projets et procédures réalisées en formation TSSR, en stage ou à titre personnel.
 
-* ⏳ **[`LAB TSSR`](https://github.com/elreviae/lab-tssr)** - (EN COURS) - Ensemble de projets et procédures réalisées en formation TSSR, en stage ou à titre personnel.
-* ✅ **[`import-AD-Utilisateurs`](https://github.com/elreviae/import-AD-Utilisateurs)** - Script PowerShell d'import automatisé d'utilisateurs dans Active Directory depuis un fichier CSV.
-* ✅ **[`Robocopy-script-tools`](https://github.com/elreviae/Robocopy-script-tools)** - Scripts PowerShell de synchronisation et de sauvegarde basés sur Robocopy.
-* ✅ **[`tools-cli`](https://github.com/elreviae/tools-cli)** - Aide-mémoire et guides CLI (Linux, WSL2, Windows, Docker).
+---
+✅ **[`import-AD-Utilisateurs`](https://github.com/elreviae/import-AD-Utilisateurs)** - Script PowerShell d'import automatisé d'utilisateurs dans Active Directory depuis un fichier CSV.
+
+---
+
+✅ **[`Robocopy-script-tools`](https://github.com/elreviae/Robocopy-script-tools)** - Scripts PowerShell de synchronisation et de sauvegarde basés sur Robocopy.
+
+---
+✅ **[`tools-cli`](https://github.com/elreviae/tools-cli)** - Aide-mémoire et guides CLI (Linux, WSL2, Windows, Docker).
 
 ---
 
 <a id="développement-web"></a>
+
 # 🌐  $\color{green}{\textsf{Développement Web}}$
 
-Projets web de formation, outils personnels, intégration, utilisation d'API.
+*Projets web de formation, outils personnels, intégration, utilisation d'API.*
 
-* ✅ **[`Django MOVIETV`](https://github.com/elreviae/django-movietv-tmdb)** - Application Django pour explorer les films et séries en vogue via l'API TMDB, avec Vercel.
-* ✅ **[`WHOIS Lookup`](https://github.com/elreviae/whois-app)** - Une application simple PHP de recherche WHOIS utilisant ip-api.com et Leaflet JS.
-* ✅ **[`Django INVentOry`](https://github.com/elreviae/django-inventory)** - Django INVentOry est une application web simple de gestion d'inventaire pour un parc informatique.
-* ✅ **[`Gestion-Clients-PHP-MySQL`](https://github.com/elreviae/Gestion-Clients-PHP-MySQL)** - Formulaire de Gestion clients - Affichage tableau.
-* ✅ **[`simple-password-generator`](https://github.com/elreviae/simple-password-generator)** - Un générateur de mots de passe simple en JavaScript utilisant Bootstrap.
-* ✅ **[`coviddata`](https://github.com/elreviae/coviddata)** - Tableau de bord en JS sur l'évolution du Covid-19 dans le monde.
-* ✅ **[elreviae.com](https://elreviae.com)** - Site personnel et portfolio digital art (WordPress).
+✅ **[`Django MOVIETV`](https://github.com/elreviae/django-movietv-tmdb)** - Application Django pour explorer la tendances des films et séries via l'API TMDB. Hebergée sur Vercel.
+
+---
+✅ **[`WHOIS Lookup`](https://github.com/elreviae/whois-app)** - Une application simple PHP de recherche WHOIS utilisant ip-api.com et Leaflet JS.
+
+---
+✅ **[`Django INVentOry`](https://github.com/elreviae/django-inventory)** - Django INVentOry est une application web simple de gestion d'inventaire pour un parc informatique.
+
+---
+✅ **[`Gestion-Clients-PHP-MySQL`](https://github.com/elreviae/Gestion-Clients-PHP-MySQL)** - Formulaire de Gestion clients - Affichage tableau.
+
+---
+✅ **[`simple-password-generator`](https://github.com/elreviae/simple-password-generator)** - Un générateur de mots de passe simple en JavaScript utilisant Bootstrap.
+
+---
+✅ **[`coviddata`](https://github.com/elreviae/coviddata)** - Tableau de bord en JS sur l'évolution du Covid-19 dans le monde.
+
+---
+✅ <a href="https://elreviae.com" target="_blank" rel="noopener noreferrer">**elreviae.com**</a> - Site personnel et portfolio digital art (WordPress).
 
 ---
 
 <a id="compétences"></a>
+
 # 🛠️ $\color{orange}{\textsf{Compétences}}$
 
 | DOMAINE | TECJNOLOGIES & OUTILS |
