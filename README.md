@@ -75,9 +75,9 @@ With several years of experience, I combine a background in web development and 
 | PROJET | DESCRIPTION |
 | :--- | :--- |
 | ⏳ **[`LAB TSSR`](https://github.com/elreviae/lab-tssr)** | (EN COURS) - Ensemble de projets et procédures réalisées en formation TSSR, en stage ou à titre personnel.|
-| ✅ **[`import‑AD‑Utilisateurs`](https://github.com/elreviae/import-AD-Utilisateurs)** | Script PowerShell d'import automatisé d'utilisateurs dans Active Directory depuis un fichier CSV.| 
-| ✅ **[`Robocopy‑script‑tools`](https://github.com/elreviae/Robocopy-script-tools)** |  Scripts PowerShell de synchronisation et de sauvegarde basés sur Robocopy.| 
-| ✅ **[`tools‑cli`](https://github.com/elreviae/tools-cli)** | Aide-mémoire et guides CLI (Linux, WSL2, Windows, Docker).| 
+| ✅ **[`import-AD`](https://github.com/elreviae/import-AD-Utilisateurs)** | Script PowerShell d'import automatisé d'utilisateurs dans Active Directory depuis un fichier CSV.| 
+| ✅ **[`Robocopy-script`](https://github.com/elreviae/Robocopy-script-tools)** |  Scripts PowerShell de synchronisation et de sauvegarde basés sur Robocopy.| 
+| ✅ **[`tools-cli`](https://github.com/elreviae/tools-cli)** | Aide-mémoire et guides CLI (Linux, WSL2, Windows, Docker).| 
 
 ---
 <a id="développement-web"></a>
@@ -91,8 +91,8 @@ With several years of experience, I combine a background in web development and 
 | ✅ **[`Django MOVIETV`](https://github.com/elreviae/django-movietv-tmdb)**  | Application Django pour explorer les tendances des films et séries via l'API TMDB. Hébergée sur Vercel. |
 | ✅ **[`WHOIS Lookup`](https://github.com/elreviae/whois-app)**  | Une application simple en PHP / JS de recherche WHOIS utilisant ip-api.com et Leaflet JS. |
 | ✅ **[`Django INVentOry`](https://github.com/elreviae/django-inventory)** | Django INVentOry est une application web simple de gestion d'inventaire pour un parc informatique. |
-| ✅ **[`Gestion‑Clients‑PHP‑MySQL`](https://github.com/elreviae/Gestion-Clients-PHP-MySQL)**  |Formulaire de Gestion clients - Affichage tableau.  |
-| ✅ **[`simple‑password‑generator`](https://github.com/elreviae/simple-password-generator)** | Un générateur de mots de passe simple en JavaScript utilisant Bootstrap. |
+| ✅ **[`Gestion-Clients`](https://github.com/elreviae/Gestion-Clients-PHP-MySQL)**  |Formulaire de Gestion clients PHP et MySQL - Affichage en tableau.  |
+| ✅ **[`password-generator`](https://github.com/elreviae/simple-password-generator)** | Un générateur de mots de passe simple en JavaScript utilisant Bootstrap. |
 | ✅ **[`coviddata`](https://github.com/elreviae/coviddata)**| Tableau de bord en JS sur l'évolution du Covid-19 dans le monde. |
 | ✅ <a href="https://elreviae.com" target="_blank" rel="noopener noreferrer">**elreviae.com**</a> | Site personnel et portfolio digital art (WordPress). |
 
@@ -103,13 +103,13 @@ With several years of experience, I combine a background in web development and 
 
 | DOMAINE | TECHNOLOGIES & OUTILS |
 | :--- | :--- |
-| **Systèmes ‑ Virtualisation** | Windows Server 2019/2022/2025 (AD DS, DNS, DHCP, GPO), Windows 10/11, Debian, VMware Workstation, Proxmox VE |
+| **Systèmes et Virtualisation** | Windows Server 2019/2022/2025 (AD DS, DNS, DHCP, GPO), Windows 10/11, Debian, VMware Workstation, Proxmox VE |
 | **Réseau** | VLAN, 802.1Q, routage inter-VLAN, OSPF, NAT, ACL, VPN, Wi-Fi |
 | **Sécurité** | Cisco, segmentation réseau, pfSense, OPNsense |
-| **Conteneurs ‑ Supervision** | Docker, Portainer, Arcane, Beszel, Uptime Kuma |
-| **Cloud ‑ Parc** | Microsoft 365, Entra ID |
-| **Scripting ‑ Dev** | PowerShell, Bash, Python, HTML/CSS, PHP, MySQL, WordPress, Git |
-| **Support ‑ Asssitance** | GLPI, prise en main à distance, rédaction de procédures, assistance utilisateur |
+| **Conteneurs et Supervision** | Docker, Portainer, Arcane, Beszel, Uptime Kuma |
+| **Cloud et Parc** | Microsoft 365, Entra ID |
+| **Scripting et Dev** | PowerShell, Bash, Python, HTML/CSS, PHP, MySQL, WordPress, Git |
+| **Support et Asssitance** | GLPI, prise en main à distance, rédaction de procédures, assistance utilisateur |
 
 
 ---
