@@ -53,7 +53,6 @@ Avec plusieurs années d'expérience à mon actif, j'associe un socle en dévelo
 
 ---
 
-
 ## <img src="https://flagcdn.com/w20/gb.png" width="20" alt="EN"> About
 
 **Systems & Networks Technician (TSSR - Level 5 Diploma, AFPA – 2026)**
@@ -67,14 +66,13 @@ L1/L2 Support · Windows Server · Linux · Networking · PowerShell · Python �
 With several years of experience, I combine a background in web development and L1/L2 IT support with growing expertise in systems and network administration. To deepen these technical skills, I completed the TSSR program and earned my certification in November 2026. Detail-oriented, self-driven, and adaptable, I value reliable infrastructure just as much as clear communication.
 
 ---
-
 <a id="lab-tssr"></a>
 
 # 🖥️ $\color{blue}{\textsf{Lab TSSR}}$
 
 *Dépôts consacrés à l'administration systèmes, aux réseaux, à la virtualisation et à l'automatisation (Windows Server, Debian, Proxmox, pfSense, Docker, PowerShell).*
 
-| PROJET <img width="250" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"> | DESCRIPTION <img width="350" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">|
+| PROJET | DESCRIPTION |
 | :--- | :--- |
 | ⏳ **[`LAB TSSR`](https://github.com/elreviae/lab-tssr)** | (EN COURS) - Ensemble de projets et procédures réalisées en formation TSSR, en stage ou à titre personnel.|
 | ✅ **[`import-AD-Utilisateurs`](https://github.com/elreviae/import-AD-Utilisateurs)** | Script PowerShell d'import automatisé d'utilisateurs dans Active Directory depuis un fichier CSV.| 
@@ -82,14 +80,13 @@ With several years of experience, I combine a background in web development and 
 | ✅ **[`tools-cli`](https://github.com/elreviae/tools-cli)** | Aide-mémoire et guides CLI (Linux, WSL2, Windows, Docker).| 
 
 ---
-
 <a id="développement-web"></a>
 
 # 🌐  $\color{green}{\textsf{Développement Web}}$
 
 *Projets web de formation, outils personnels, intégration, utilisation d'API.*
 
-| PROJET <img width="250" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">| DESCRIPTION <img width="350" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"> |
+| PROJET| DESCRIPTION |
 | :--- | :--- |
 | ✅ **[`Django MOVIETV`](https://github.com/elreviae/django-movietv-tmdb)**  | Application Django pour explorer la tendances des films et séries via l'API TMDB. Hebergée sur Vercel. |
 | ✅ **[`WHOIS Lookup`](https://github.com/elreviae/whois-app)**  | Une application simple PHP de recherche WHOIS utilisant ip-api.com et Leaflet JS. |
@@ -100,12 +97,11 @@ With several years of experience, I combine a background in web development and 
 | ✅ <a href="https://elreviae.com" target="_blank" rel="noopener noreferrer">**elreviae.com**</a> | Site personnel et portfolio digital art (WordPress). |
 
 ---
-
 <a id="compétences"></a>
 
 # 🛠️ $\color{orange}{\textsf{Compétences}}$
 
-| DOMAINE <img width="250" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">| TECJNOLOGIES & OUTILS <img width="350" height="1" alt="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">|
+| DOMAINE | TECHNOLOGIES & OUTILS |
 | :--- | :--- |
 | **Systèmes & Virtualisation** | Windows Server 2019/2022/2025 (AD DS, DNS, DHCP, GPO), Windows 10/11, Debian, VMware Workstation, Proxmox VE |
 | **Réseau** | VLAN, 802.1Q, routage inter-VLAN, OSPF, NAT, ACL, VPN, Wi-Fi |
