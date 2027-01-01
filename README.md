@@ -74,17 +74,12 @@ With several years of experience, I combine a background in web development and 
 
 *Dépôts consacrés à l'administration systèmes, aux réseaux, à la virtualisation et à l'automatisation (Windows Server, Debian, Proxmox, pfSense, Docker, PowerShell).*
 
-⏳ **[`LAB TSSR`](https://github.com/elreviae/lab-tssr)** - (EN COURS) - Ensemble de projets et procédures réalisées en formation TSSR, en stage ou à titre personnel.
-
----
-✅ **[`import-AD-Utilisateurs`](https://github.com/elreviae/import-AD-Utilisateurs)** - Script PowerShell d'import automatisé d'utilisateurs dans Active Directory depuis un fichier CSV.
-
----
-
-✅ **[`Robocopy-script-tools`](https://github.com/elreviae/Robocopy-script-tools)** - Scripts PowerShell de synchronisation et de sauvegarde basés sur Robocopy.
-
----
-✅ **[`tools-cli`](https://github.com/elreviae/tools-cli)** - Aide-mémoire et guides CLI (Linux, WSL2, Windows, Docker).
+| PROJET | DESCRIPTION |
+| :--- | :--- |
+| ⏳ **[`LAB TSSR`](https://github.com/elreviae/lab-tssr)** | (EN COURS) - Ensemble de projets et procédures réalisées en formation TSSR, en stage ou à titre personnel.|
+| ✅ **[`import-AD-Utilisateurs`](https://github.com/elreviae/import-AD-Utilisateurs)** | Script PowerShell d'import automatisé d'utilisateurs dans Active Directory depuis un fichier CSV.| 
+| ✅ **[`Robocopy-script-tools`](https://github.com/elreviae/Robocopy-script-tools)** |  Scripts PowerShell de synchronisation et de sauvegarde basés sur Robocopy.| 
+| ✅ **[`tools-cli`](https://github.com/elreviae/tools-cli)** | Aide-mémoire et guides CLI (Linux, WSL2, Windows, Docker).| 
 
 ---
 
@@ -94,25 +89,15 @@ With several years of experience, I combine a background in web development and 
 
 *Projets web de formation, outils personnels, intégration, utilisation d'API.*
 
-✅ **[`Django MOVIETV`](https://github.com/elreviae/django-movietv-tmdb)** - Application Django pour explorer la tendances des films et séries via l'API TMDB. Hebergée sur Vercel.
-
----
-✅ **[`WHOIS Lookup`](https://github.com/elreviae/whois-app)** - Une application simple PHP de recherche WHOIS utilisant ip-api.com et Leaflet JS.
-
----
-✅ **[`Django INVentOry`](https://github.com/elreviae/django-inventory)** - Django INVentOry est une application web simple de gestion d'inventaire pour un parc informatique.
-
----
-✅ **[`Gestion-Clients-PHP-MySQL`](https://github.com/elreviae/Gestion-Clients-PHP-MySQL)** - Formulaire de Gestion clients - Affichage tableau.
-
----
-✅ **[`simple-password-generator`](https://github.com/elreviae/simple-password-generator)** - Un générateur de mots de passe simple en JavaScript utilisant Bootstrap.
-
----
-✅ **[`coviddata`](https://github.com/elreviae/coviddata)** - Tableau de bord en JS sur l'évolution du Covid-19 dans le monde.
-
----
-✅ <a href="https://elreviae.com" target="_blank" rel="noopener noreferrer">**elreviae.com**</a> - Site personnel et portfolio digital art (WordPress).
+| PROJET | DESCRIPTION |
+| :--- | :--- |
+| ✅ **[`Django MOVIETV`](https://github.com/elreviae/django-movietv-tmdb)**  | Application Django pour explorer la tendances des films et séries via l'API TMDB. Hebergée sur Vercel. |
+| ✅ **[`WHOIS Lookup`](https://github.com/elreviae/whois-app)**  | Une application simple PHP de recherche WHOIS utilisant ip-api.com et Leaflet JS. |
+| ✅ **[`Django INVentOry`](https://github.com/elreviae/django-inventory)** | Django INVentOry est une application web simple de gestion d'inventaire pour un parc informatique. |
+| ✅ **[`Gestion-Clients-PHP-MySQL`](https://github.com/elreviae/Gestion-Clients-PHP-MySQL)**  |Formulaire de Gestion clients - Affichage tableau.  |
+| ✅ **[`simple-password-generator`](https://github.com/elreviae/simple-password-generator)** | Un générateur de mots de passe simple en JavaScript utilisant Bootstrap. |
+| ✅ **[`coviddata`](https://github.com/elreviae/coviddata)**| Tableau de bord en JS sur l'évolution du Covid-19 dans le monde. |
+| ✅ <a href="https://elreviae.com" target="_blank" rel="noopener noreferrer">**elreviae.com**</a> | Site personnel et portfolio digital art (WordPress). |
 
 ---
 
